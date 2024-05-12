@@ -27,3 +27,17 @@
 
 ![image](https://github.com/yahav7/myWebLabNote/assets/74822479/339f43e2-1934-45fd-9e61-98b2f3bb81f8)
 
+# SQL Injections
+## Subverting Query Logic
+אחד מהדברים הטובים ב SQL הוא זה שלפעמים אפשר לשחק עם הלוגיקה שלו. 
+באפליקצייה לדוגמה מתי שמכניסים את השם משתמש והסיסמה  admin / p@ssw0rd.   זה מבצע 
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/33cdedf6-daff-4243-b2bc-8b89c36a3c01)
+
+בדוגמה הזו אפשר לשחק עם זה קצת  ואז זה יעשה : 
+
+` Executing query: SELECT * FROM logins WHERE username='tom' or '1'='1' AND password = 'asdfghjkl';  `
+
+
+
+
+
