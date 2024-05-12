@@ -2,3 +2,28 @@
 ## Intro to MySQL
 מתי שמתברים לDB יש להזין את כתובת ה IP   והפורט משום שהכתובת הדיפולטיבית שה SQL ניגש אליה היא  localhost
 ` mysql -u root -h HOST_IP -P HOST_PASSWOD  -p `
+
+שאנחנו רוצים לראות את שמות ה בסיסי נתונים בשרת אפשר להקליד 
+`show database;`
+
+ואז אם אנחנו רוצים לראות את הטבלאות השונות בתוך הבסיס נתונים 
+`show tables from dabase_name;`
+
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/51b233d7-9b11-46fe-a123-4591255100eb)
+
+ואז אם נכנס יותר עמוק יש עמודות ואם נרצה את שמות העמודות בטבלה  נקליד 
+
+`describe TABLE_NAME`
+
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/7802fc61-aa91-4b46-bba9-5f4953bb7cdf)
+
+
+
+
+## SQL Operators
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/9871d875-e19f-44e4-a1f8-926d3f78c383)
+
+עם הסימנים אפשר לשלב תנאים יחדיו 
+
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/339f43e2-1934-45fd-9e61-98b2f3bb81f8)
+
