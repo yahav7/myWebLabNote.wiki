@@ -54,7 +54,14 @@ a' OR id='5') --
 כלומר, אני הוספתי תנאי של או ואגב: 
 " דני או מס זהות 5 אגב אתה חייב לי כסף "
 
-## ## Union Clause
+## Union Clause
 השימוש בפעולה איחוד היא כאשר אנחנו רוצים רוצים לאחד נתונים בתבלאות שונות ב SQL 
 ``SELECT * FROM TABLES1 UNION SELECT * FROM TABLES2;
 ``
+אם  מספר העמודות שונה אפשר למלא את  העמות הריקות בספאם 
+
+`  SELECT * FROM employees UNION SELECT *,1,2,3,4 FROM departments;`
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/fb2bea0f-f2c9-4040-b1d0-5e692e1ebd6a)
+
+
+
