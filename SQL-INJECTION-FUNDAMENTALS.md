@@ -38,6 +38,19 @@
 ` Executing query: SELECT * FROM logins WHERE username='tom' or '1'='1' AND password = 'asdfghjkl';  `
 
 
+## Using Comments
+אפשר להשתמש בתגובה  (כדרך אגב ) 
+אם אני אומר  "דני  אגב אתה חייב לי כסף" דני מקבל את שני הדברים דני וחייב לי כסף 
+ככה אנחנו גם משתמשים ב SQL 
+שם משתמש :  
+
+a' OR id='5') -- 
+
+מוצג ככה : 
+
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/44f9ea89-90e9-4b8f-a89f-405952a009f9)
 
 
+כלומר, אני הוספתי תנאי של או ואגב: 
+" דני או מס זהות 5 אגב אתה חייב לי כסף 
 
