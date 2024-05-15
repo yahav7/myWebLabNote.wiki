@@ -1,3 +1,5 @@
+
+[SQL injection cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet)
 # MySQL
 ## Intro to MySQL
 מתי שמתברים לDB יש להזין את כתובת ה IP   והפורט משום שהכתובת הדיפולטיבית שה SQL ניגש אליה היא  localhost
@@ -63,5 +65,10 @@ a' OR id='5') --
 `  SELECT * FROM employees UNION SELECT *,1,2,3,4 FROM departments;`
 ![image](https://github.com/yahav7/myWebLabNote/assets/74822479/fb2bea0f-f2c9-4040-b1d0-5e692e1ebd6a)
 
+## data bases enumeritain 
+אפשר  לבדוק כמה עמודות  ה SQL של הדף מכיל על ידי  UNION  דוגמא ל 20UNION  של 2 
+`https://0a8f00ca040da35d8055031b002900f6.web-security-academy.net/filter?category=Tech+gifts%27%20UNION+SELECT%20%27abc%27,%27def%27%20FROM+dual--`
+ 
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/f223127d-3401-457a-b97e-cffd965739cb)
 
 
