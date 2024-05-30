@@ -10,7 +10,13 @@
 ואפשר לעקוף את זה על ידי שמוש בכלי פרוקסי שונים 
 ![image](https://github.com/yahav7/myWebLabNote/assets/74822479/4736b5e8-0973-4d29-ba03-dd86e8fa8fc1)
 
- 
+ ## Blind OS command injection vulnerabilities
+יש גם מצב  שהבקשה שאני שולח היא לא תיהיה בשורת הכתובת  לדוגמה בתגובה שאני מוסיף לאתר  אני רואה את אותה כתובת URL 
+בעזרת כלי פרוקסי אפשר לערוך את הבקשה 
+![image](https://github.com/yahav7/myWebLabNote/assets/74822479/090b10fb-3eeb-4628-8247-cbeff01cbb53)
+
+לדומה פה ערכתי את השורה email 
+
 
 # Filter Evasion
 # Prevention
