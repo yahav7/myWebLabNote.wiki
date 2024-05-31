@@ -9,3 +9,6 @@
 פיילויס וencoding 
 ![image](https://github.com/yahav7/M/assets/74822479/f9feb362-952b-4b38-8dd7-c70aac8ee540)
 
+בburp 
+יש להשתמש ב ctrl +u 
+על מנת לקודד את השינוי ל url
