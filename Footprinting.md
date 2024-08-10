@@ -98,8 +98,36 @@ authorized_keys  id_rsa  id_rsa.pub  known_hosts
 אחרי זה התחברתי לשרת עם השם משתמש והאוטנטיקציה הייתה  כבר במחשב
 
 
+## Footprinting Lab - Medium
+
+עכשיו זה אומר לנו ששרת פנימי גם נכנס לסקופ לכן עשיתי סריקת פורטים שוב על השרת הזה 
+
+הפורטים אשר פתוחים הם 111,135,139,445,2029,3389  
+
+אז ניסיתי לראות מה קשור לאחסון ברשת משרדית  פנימית ולפורטים הללו 
+מצאתי ש NFS  
+קשור לאחסון פנימי אז התחלתי לחפור (כזה אני ) 
+אחרי זה  התענתי את האחסון הפנימי במחשב שלי 
+מכיוון שלא היו לי הרשאות השתמשי ב סופר יוזר המקומי  על מנת לראות מה זה מכיל 
+ראיתי שזה מכיל  קבצים של טיקטים 
+לא רציתי לבזבז יותר זמן מאשר שכבר בזבזתי 
+לכן השתמשי ב 
+`sudo ls -n TechSupport/`
+
+![image](https://github.com/user-attachments/assets/0f682bfe-5f18-498f-a619-9912cd0264c2)
+
+ומצאתי את הטיקט הרלוונטי 
+
+ 1smtp {
+ 2    host=smtp.web.dev.inlanefreight.htb
+ 3    #port=25
+ 4    ssl=true
+ 5    user="alex"
+ 6    password="lol123!mD"
+ 7    from="alex.g@web.dev.inlanefreight.htb"
 
 
+![image](https://github.com/user-attachments/assets/cf73c601-404f-479b-bcf0-921e38f34d10)
 
 
 
