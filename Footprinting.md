@@ -65,5 +65,10 @@ QUIT | The client terminates the session.
 
 ![image](https://github.com/user-attachments/assets/e9ba4b63-814e-4b88-9620-17c32b5ea4d9)
 
+## IPMI
+
+default passwold 
+![image](https://github.com/user-attachments/assets/8056e08e-c905-491c-9fbf-98160248ad42)
+
 # Remote Management Protocols
 # Skills Assessment
