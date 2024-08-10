@@ -61,6 +61,9 @@ EXPN | The client also checks if a mailbox is available for messaging with this 
 NOOP | The client requests a response from the server to prevent disconnection due to time-out.
 QUIT | The client terminates the session.
 
+## Oracle TNS
+
+![image](https://github.com/user-attachments/assets/e9ba4b63-814e-4b88-9620-17c32b5ea4d9)
 
 # Remote Management Protocols
 # Skills Assessment
