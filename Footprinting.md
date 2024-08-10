@@ -72,3 +72,34 @@ default passwold
 
 # Remote Management Protocols
 # Skills Assessment
+
+## Footprinting Lab - Easy
+
+עשיתי סריקת פורטים ומצאתי  2 פורטים של FTP 
+פורט 21 ופורט  2121 
+
+![image](https://github.com/user-attachments/assets/b7c2de08-ad49-47db-b8d5-ce4aa2781d8b)
+מתי שנכנסתי ל 21 ול 2121 עם השם משתמש והסיסמא זה לא נתן לי שום תוצאה 
+
+
+אחרי זה הבנתי שאני צריך להוריד את כל התוכן  בעזרת 
+` wget -m --no-passive ftp://ceil:qwer1234@10.129.222.88:2121`
+
+ניסיתי גם את פורט 21 אבל זה היה ריק 
+
+בפורט 2121 
+היה את הקבצים הבאים 
+authorized_keys  id_rsa  id_rsa.pub  known_hosts 
+
+לאחר חיפוש בגוגל  
+מצאתי אך אפשר להשתמש בקבצים על ידיע  העתקה לתקיה 
+~/.ssh 
+
+אחרי זה התחברתי לשרת עם השם משתמש והאוטנטיקציה הייתה  כבר במחשב
+
+
+
+
+
+
+
