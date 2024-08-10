@@ -130,4 +130,13 @@ authorized_keys  id_rsa  id_rsa.pub  known_hosts
 ![image](https://github.com/user-attachments/assets/cf73c601-404f-479b-bcf0-921e38f34d10)
 
 
+אחרי שלא הצלחתי להכנס ל MSSQL עם השם משתמש של אללקס 
+אניתי לחפש בשירות ה SNB אשר היה כתוב בטיקט 
+מצאתי את  את התיקיות המשוטפות בעזרת הסיסמה של אלקס ואז נכנסתי לקובץ ה 'חשוב' ומשם מצאתי את הסימא לאדמין 
+נתחברתי ב RDP ומשם  מצאתי את הסיסמא שביקשו ממני 
+
+
+מצאתי את הסיסמא של HTB 
+![image](https://github.com/user-attachments/assets/2fad75a7-ced2-4f45-a1ab-35de43aaf55d)
+
 
