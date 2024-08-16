@@ -139,4 +139,18 @@ authorized_keys  id_rsa  id_rsa.pub  known_hosts
 מצאתי את הסיסמא של HTB 
 ![image](https://github.com/user-attachments/assets/2fad75a7-ced2-4f45-a1ab-35de43aaf55d)
 
+## Footprinting Lab - Hard
+
+קודם חיפשתי סרינג ציבורי 
+אחרי זה חיפשי ב braa  את ה הסטרינג  שמצאתי 
+`braa exaple@IP:1.*`
+ אז מצאתי את השם משתמש והסיסמא של תום 
+
+משם הגעתי למייל 
+במייל מצאתי קוד ל SSH 
+
+היכנסתי לSSH 
+
+ומאתי את מה שהייתי צריך ב MYSQL 
+
 
