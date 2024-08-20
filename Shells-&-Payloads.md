@@ -60,3 +60,7 @@ Metasploit יכול להשתמש ב-PoCs מ-Exploit-DB כדי ליצור ולה�
 ![image](https://github.com/user-attachments/assets/832ec244-a91c-45d7-a4b3-cf9d1be17e6a)
 
 
+# Payloads
+
+![image](https://github.com/user-attachments/assets/47d05526-6994-4493-98f2-33ae333fd7d1)
+
